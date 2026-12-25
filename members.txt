@@ -24,3 +24,4 @@ kuaike=星軌管理|3
 mai_mang=會長之友|9
 Infinity_VK=會長之友|9
 ALPPEAN=會長之友之友|9
+雌鳩Neko=星軌之友|9
