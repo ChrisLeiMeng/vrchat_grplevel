@@ -22,3 +22,4 @@ kuaike=星軌管理|3
 森芝木okay=星軌之友|9
 欧辰的落尘=星軌之友|9
 mai_mang=會長之友|9
+Infinity_VK=會長之友|9
