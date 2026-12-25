@@ -23,3 +23,4 @@ kuaike=星軌管理|3
 欧辰的落尘=星軌之友|9
 mai_mang=會長之友|9
 Infinity_VK=會長之友|9
+ALPPEAN=會長之友之友|9
